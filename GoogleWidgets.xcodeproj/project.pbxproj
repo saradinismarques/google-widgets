@@ -1,0 +1,483 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		09E425501EF262F6B0B7A632 /* TodoTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6E534A350AC60370F14980B /* TodoTab.swift */; };
+		125462B0D057D01B24C0E734 /* CalendarViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 306A4E28B9C905EE8BA62E2E /* CalendarViews.swift */; };
+		21FA28445417291B9460D64A /* GCalWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12275BB44AB97321946803EB /* GCalWidget.swift */; };
+		2436481583BDEC99695FE7FB /* GoogleAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05B562E1360AEFEF9232387C /* GoogleAPI.swift */; };
+		314A193B3FA73875F28381A6 /* TodoViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5090FDFAFCC393A7EC16E60 /* TodoViews.swift */; };
+		36CD7806A044457692BAD877 /* GCalWidgetApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6198FF0F38AFEA0F9AD15B32 /* GCalWidgetApp.swift */; };
+		3CF1D434843497642CA34CF9 /* TodoData.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD91C35FC6E4448B66096B74 /* TodoData.swift */; };
+		4A1642D75A1122ED55FB354B /* CalendarData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CDC7CDEE9B31CAFEA5AB953 /* CalendarData.swift */; };
+		4CFCA0493B786493DAD13B68 /* WidgetSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 082ED335867642E084A31349 /* WidgetSettings.swift */; };
+		5403365C46FDFBE102943694 /* GoogleAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05B562E1360AEFEF9232387C /* GoogleAPI.swift */; };
+		569C1385A464BB5109738652 /* TodoWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CC46232A68568076BD4FF6C /* TodoWidget.swift */; };
+		57F78BF60B95BB912A2C112B /* TodoViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5090FDFAFCC393A7EC16E60 /* TodoViews.swift */; };
+		5E1E3DAD558EFCD7CD2F4DC7 /* WidgetSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 082ED335867642E084A31349 /* WidgetSettings.swift */; };
+		75A0B8110FFD8CA45CBF6831 /* CalendarViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 306A4E28B9C905EE8BA62E2E /* CalendarViews.swift */; };
+		7A1099C675C169B99C099D0F /* GoogleAuth.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1753782175CCBCAF2C9C080 /* GoogleAuth.swift */; };
+		7AD2A8BBF2638C32AC16812B /* CalendarData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CDC7CDEE9B31CAFEA5AB953 /* CalendarData.swift */; };
+		99AFED7AF2102C3FFC3E7C0E /* TodoData.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD91C35FC6E4448B66096B74 /* TodoData.swift */; };
+		C1B984E42D6CAE30EAC99272 /* EventNotifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A84169DF71933ACE9645A4C /* EventNotifier.swift */; };
+		C84327656105A488CB3257BF /* GCalWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = F430E04ACE947E9F5AFD62A6 /* GCalWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		F9E1AC92A7034EDDF257EAA2 /* EventNotifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A84169DF71933ACE9645A4C /* EventNotifier.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		69B04AFD8CF691423ED1CAB6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BEA6A91125224B11B9D715A0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A31727694993419D59E496A8;
+			remoteInfo = GCalWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		85A6EE4473F033CBB5C81199 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				C84327656105A488CB3257BF /* GCalWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		05B562E1360AEFEF9232387C /* GoogleAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoogleAPI.swift; sourceTree = "<group>"; };
+		082ED335867642E084A31349 /* WidgetSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetSettings.swift; sourceTree = "<group>"; };
+		0CC46232A68568076BD4FF6C /* TodoWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoWidget.swift; sourceTree = "<group>"; };
+		12275BB44AB97321946803EB /* GCalWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GCalWidget.swift; sourceTree = "<group>"; };
+		2CDC7CDEE9B31CAFEA5AB953 /* CalendarData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarData.swift; sourceTree = "<group>"; };
+		306A4E28B9C905EE8BA62E2E /* CalendarViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarViews.swift; sourceTree = "<group>"; };
+		4A84169DF71933ACE9645A4C /* EventNotifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventNotifier.swift; sourceTree = "<group>"; };
+		4DD59B5233E463BE0278CB4F /* GCalWidget.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GCalWidget.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6198FF0F38AFEA0F9AD15B32 /* GCalWidgetApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GCalWidgetApp.swift; sourceTree = "<group>"; };
+		65B913F9CBA2650AD0BA894C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		65EC4AC445034F4B94FD4B25 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		AD91C35FC6E4448B66096B74 /* TodoData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoData.swift; sourceTree = "<group>"; };
+		B1753782175CCBCAF2C9C080 /* GoogleAuth.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoogleAuth.swift; sourceTree = "<group>"; };
+		B5090FDFAFCC393A7EC16E60 /* TodoViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoViews.swift; sourceTree = "<group>"; };
+		B608082A02FC15CA410476CD /* App.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = App.entitlements; sourceTree = "<group>"; };
+		C6E534A350AC60370F14980B /* TodoTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoTab.swift; sourceTree = "<group>"; };
+		F430E04ACE947E9F5AFD62A6 /* GCalWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = GCalWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		F54606310EF039A05E5A5B68 /* Widget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Widget.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		4C4BC12148FA57E154099251 = {
+			isa = PBXGroup;
+			children = (
+				7AB7F6FCD21220D0016E9910 /* App */,
+				D463B7E291E9C059AD4265DC /* Shared */,
+				F6488FBA2989747466247729 /* Widget */,
+				8B0AACFD392A4B2B539B6924 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7AB7F6FCD21220D0016E9910 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B608082A02FC15CA410476CD /* App.entitlements */,
+				6198FF0F38AFEA0F9AD15B32 /* GCalWidgetApp.swift */,
+				B1753782175CCBCAF2C9C080 /* GoogleAuth.swift */,
+				65B913F9CBA2650AD0BA894C /* Info.plist */,
+				C6E534A350AC60370F14980B /* TodoTab.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		8B0AACFD392A4B2B539B6924 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4DD59B5233E463BE0278CB4F /* GCalWidget.app */,
+				F430E04ACE947E9F5AFD62A6 /* GCalWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D463B7E291E9C059AD4265DC /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				2CDC7CDEE9B31CAFEA5AB953 /* CalendarData.swift */,
+				306A4E28B9C905EE8BA62E2E /* CalendarViews.swift */,
+				4A84169DF71933ACE9645A4C /* EventNotifier.swift */,
+				05B562E1360AEFEF9232387C /* GoogleAPI.swift */,
+				AD91C35FC6E4448B66096B74 /* TodoData.swift */,
+				B5090FDFAFCC393A7EC16E60 /* TodoViews.swift */,
+				082ED335867642E084A31349 /* WidgetSettings.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		F6488FBA2989747466247729 /* Widget */ = {
+			isa = PBXGroup;
+			children = (
+				12275BB44AB97321946803EB /* GCalWidget.swift */,
+				65EC4AC445034F4B94FD4B25 /* Info.plist */,
+				0CC46232A68568076BD4FF6C /* TodoWidget.swift */,
+				F54606310EF039A05E5A5B68 /* Widget.entitlements */,
+			);
+			path = Widget;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8AF84C0783E8CE7EA6DB0FEA /* GCalWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 028698A84610713DC663187C /* Build configuration list for PBXNativeTarget "GCalWidget" */;
+			buildPhases = (
+				49B88578AE391C5A24C3CD47 /* Sources */,
+				85A6EE4473F033CBB5C81199 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C053F7D89C5DAC5D1F793290 /* PBXTargetDependency */,
+			);
+			name = GCalWidget;
+			packageProductDependencies = (
+			);
+			productName = GCalWidget;
+			productReference = 4DD59B5233E463BE0278CB4F /* GCalWidget.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A31727694993419D59E496A8 /* GCalWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DCF7E0E84D3071B1C09BEA66 /* Build configuration list for PBXNativeTarget "GCalWidgetExtension" */;
+			buildPhases = (
+				5F9D4683EC1EE483FF7070A1 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GCalWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = GCalWidgetExtension;
+			productReference = F430E04ACE947E9F5AFD62A6 /* GCalWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BEA6A91125224B11B9D715A0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					8AF84C0783E8CE7EA6DB0FEA = {
+						ProvisioningStyle = Automatic;
+					};
+					A31727694993419D59E496A8 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = F8BA8287E7DEA9207E2B4428 /* Build configuration list for PBXProject "GoogleWidgets" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 4C4BC12148FA57E154099251;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 8B0AACFD392A4B2B539B6924 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8AF84C0783E8CE7EA6DB0FEA /* GCalWidget */,
+				A31727694993419D59E496A8 /* GCalWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		49B88578AE391C5A24C3CD47 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7AD2A8BBF2638C32AC16812B /* CalendarData.swift in Sources */,
+				125462B0D057D01B24C0E734 /* CalendarViews.swift in Sources */,
+				C1B984E42D6CAE30EAC99272 /* EventNotifier.swift in Sources */,
+				36CD7806A044457692BAD877 /* GCalWidgetApp.swift in Sources */,
+				2436481583BDEC99695FE7FB /* GoogleAPI.swift in Sources */,
+				7A1099C675C169B99C099D0F /* GoogleAuth.swift in Sources */,
+				3CF1D434843497642CA34CF9 /* TodoData.swift in Sources */,
+				09E425501EF262F6B0B7A632 /* TodoTab.swift in Sources */,
+				57F78BF60B95BB912A2C112B /* TodoViews.swift in Sources */,
+				4CFCA0493B786493DAD13B68 /* WidgetSettings.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5F9D4683EC1EE483FF7070A1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4A1642D75A1122ED55FB354B /* CalendarData.swift in Sources */,
+				75A0B8110FFD8CA45CBF6831 /* CalendarViews.swift in Sources */,
+				F9E1AC92A7034EDDF257EAA2 /* EventNotifier.swift in Sources */,
+				21FA28445417291B9460D64A /* GCalWidget.swift in Sources */,
+				5403365C46FDFBE102943694 /* GoogleAPI.swift in Sources */,
+				99AFED7AF2102C3FFC3E7C0E /* TodoData.swift in Sources */,
+				314A193B3FA73875F28381A6 /* TodoViews.swift in Sources */,
+				569C1385A464BB5109738652 /* TodoWidget.swift in Sources */,
+				5E1E3DAD558EFCD7CD2F4DC7 /* WidgetSettings.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C053F7D89C5DAC5D1F793290 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A31727694993419D59E496A8 /* GCalWidgetExtension */;
+			targetProxy = 69B04AFD8CF691423ED1CAB6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0688A58ED69ABE0A0C1762E0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		47C859CDEF4610D131114565 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		546A7FF47FE8DB0ACE5C5C2A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widget/Widget.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.saramarques.GCalWidget.Widget;
+				PRODUCT_NAME = GCalWidgetExtension;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		6E5576068266980842FE19B9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/App.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.saramarques.GCalWidget;
+				PRODUCT_NAME = "Google Widgets";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		74379170AF1E5C882DEE12D7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widget/Widget.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.saramarques.GCalWidget.Widget;
+				PRODUCT_NAME = GCalWidgetExtension;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		DD39F6BF68127C96E1D3E8E0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/App.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.saramarques.GCalWidget;
+				PRODUCT_NAME = "Google Widgets";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		028698A84610713DC663187C /* Build configuration list for PBXNativeTarget "GCalWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6E5576068266980842FE19B9 /* Debug */,
+				DD39F6BF68127C96E1D3E8E0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DCF7E0E84D3071B1C09BEA66 /* Build configuration list for PBXNativeTarget "GCalWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				74379170AF1E5C882DEE12D7 /* Debug */,
+				546A7FF47FE8DB0ACE5C5C2A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F8BA8287E7DEA9207E2B4428 /* Build configuration list for PBXProject "GoogleWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				47C859CDEF4610D131114565 /* Debug */,
+				0688A58ED69ABE0A0C1762E0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BEA6A91125224B11B9D715A0 /* Project object */;
+}

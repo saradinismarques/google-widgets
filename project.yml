@@ -1,0 +1,72 @@
+name: GoogleWidgets
+options:
+  bundleIdPrefix: com.saramarques
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_HARDENED_RUNTIME: YES
+
+targets:
+  GCalWidget:
+    type: application
+    platform: macOS
+    sources: [App, Shared]
+    dependencies:
+      - target: GCalWidgetExtension
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Google Widgets
+        LSApplicationCategoryType: public.app-category.productivity
+        # Reminders stay on screen until dismissed (like Apple Calendar).
+        NSUserNotificationAlertStyle: alert
+        NSCalendarsFullAccessUsageDescription: Shows your Google Calendar events in the Calendar widget.
+        NSCalendarsUsageDescription: Shows your Google Calendar events in the Calendar widget.
+        CFBundleURLTypes:
+          - CFBundleURLName: com.saramarques.GCalWidget
+            CFBundleURLSchemes: [gcalwidget]
+    entitlements:
+      path: App/App.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        com.apple.security.personal-information.calendars: true
+        com.apple.security.network.client: true
+        com.apple.security.network.server: true
+        com.apple.security.temporary-exception.files.home-relative-path.read-write:
+          - /Library/Application Support/GCalWidget/
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.saramarques.GCalWidget
+        PRODUCT_NAME: Google Widgets
+
+  GCalWidgetExtension:
+    type: app-extension
+    platform: macOS
+    sources: [Widget, Shared]
+    info:
+      path: Widget/Info.plist
+      properties:
+        CFBundleDisplayName: Calendar
+        NSCalendarsFullAccessUsageDescription: Shows your Google Calendar events in the Calendar widget.
+        NSCalendarsUsageDescription: Shows your Google Calendar events in the Calendar widget.
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    entitlements:
+      path: Widget/Widget.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        com.apple.security.personal-information.calendars: true
+        com.apple.security.network.client: true
+        com.apple.security.temporary-exception.files.home-relative-path.read-only:
+          - /Library/Application Support/GCalWidget/
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.saramarques.GCalWidget.Widget
+        PRODUCT_NAME: GCalWidgetExtension
