@@ -25,7 +25,7 @@ struct TodoList: Codable, Identifiable, Hashable {
         TodoList(title: "To-do", colorHex: "#FFF8B8", items: [
             TodoItem(text: "Reply to design review comments"),
             TodoItem(text: "Book flights for January"),
-            TodoItem(text: "Prepare ISSA standup notes"),
+            TodoItem(text: "Prepare standup notes"),
             TodoItem(text: "Buy groceries"),
             TodoItem(text: "Send expense report", done: true),
         ])

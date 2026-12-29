@@ -54,13 +54,14 @@ struct DateHeader: View {
     var bigSize: CGFloat
 
     var body: some View {
-        VStack(spacing: 0) {
+        VStack(alignment: .leading, spacing: 0) {
             Text(date.formatted(.dateTime.month(.wide)))
                 .font(.system(size: 12.5, weight: .semibold))
                 .foregroundStyle(.primary)
             Text(date.formatted(.dateTime.weekday(.wide)).uppercased())
                 .font(.system(size: 16, weight: .bold))
                 .foregroundStyle(Color.accentBlue)
+                .frame(maxWidth: .infinity, alignment: .leading)
             Spacer(minLength: 0)
             Text(date.formatted(.dateTime.day()))
                 .font(.system(size: bigSize, weight: .regular))

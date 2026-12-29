@@ -139,7 +139,7 @@ final class AppModel: ObservableObject {
 
     func sendTestNotification() {
         let content = UNMutableNotificationContent()
-        content.title = "ISSA Standup/Team Meeting"
+        content.title = "Team Standup"
         content.body = "In \(settings.notifyMinutesBefore) minutes · test reminder"
         content.sound = EventNotifier.sound(settings.notifySound)
         let trigger = UNTimeIntervalNotificationTrigger(timeInterval: 3, repeats: false)
